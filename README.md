@@ -24,8 +24,8 @@ Independently, I maintain open-source Microsoft security tooling and run public 
 
 ## Certifications
 
-- **Microsoft Certified: Security Operations Analyst Associate (SC-200)** — Active (valid through June 2027, Credential ID `AF8BA78497125298`)
-- **Microsoft Certified: Identity and Access Administrator Associate (SC-300)** — Active (valid through August 2027)
+- **Microsoft Certified: Security Operations Analyst Associate (SC-200)** — Active (valid through June 2027, Credential ID `AF8BA78497125298`) · [Verify on Microsoft Learn](https://learn.microsoft.com/api/credentials/share/en-us/Trymhaaknsson-1998/AF8BA78497125298?sharingId=12B4CF5932CBE6C)
+- **Microsoft Certified: Identity and Access Administrator Associate (SC-300)** — Active (valid through August 2027, Credential ID `151527395D5B1B8C`) · [Verify on Microsoft Learn](https://learn.microsoft.com/api/credentials/share/en-us/Trymhaaknsson-1998/151527395D5B1B8C?sharingId=12B4CF5932CBE6C)
 - **Microsoft Certified: Azure Fundamentals (AZ-900)** — Credential ID `I810-5979`
 - **NSM ICT Security Principles** — Norwegian National Security Authority (`E320-Sikkerhetsmåneden2022`)
 
