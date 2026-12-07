@@ -1,26 +1,36 @@
 # Trym Håkansson
 
-I build agentic systems: autonomous pipelines that run unattended, MCP servers, and AI-native workflows where agents do the heavy lifting. Prototype today, ship this week, let it run.
+Senior Cybersecurity Consultant at [Spirhed Norway AS](https://spirhed.com/) (Microsoft Sentinel, Defender XDR, Entra ID, KQL, incident response, and MDR operations). Previously Lead, Security Operations at Crayon.
 
-Day job: consultant on Microsoft security and Azure hybrid platforms (Defender XDR, Sentinel, Azure Local). Most of what I automate started as real friction in that work.
+Independently, I maintain open-source Microsoft security tooling and run public web/cloud systems and agentic workflows.
 
-## What I'm running and building
+## Open-source security tools
+
+| Repository | What it does |
+|---|---|
+| [custom-detection-validator](https://github.com/trymhaak/custom-detection-validator) | Pre-validates KQL queries for Microsoft Defender XDR custom detection rules (CLI + zero-install [web tool](https://trymhaak.github.io/custom-detection-validator/)). |
+| [Alert-Product-Mapping-XDR](https://github.com/trymhaak/Alert-Product-Mapping-XDR) | Read-only PowerShell tool reading Microsoft Defender XDR incidents via Microsoft Graph API and exporting recommended actions, alert types, and MITRE ATT&CK techniques to CSV. |
+| [Newsfeed-generator](https://github.com/trymhaak/Newsfeed-generator) | Automated Microsoft Security newsfeed pipeline: RSS/Atom ingestion, deduplication, AI summarization, and public JSON feed. |
+
+## Other public projects & systems I operate
 
 | Project | What it is |
 |---|---|
-| [Newsfeed-generator](https://github.com/trymhaak/Newsfeed-generator) | Fully autonomous news pipeline: fetches, deduplicates, AI-writes headlines and summaries, publishes every six hours. No human in the loop. |
-| [open-apis](https://github.com/trymhaak/open-apis) | Autonomously curated, machine-readable catalog of free Norwegian public APIs, built for AI code agents. Self-maintaining daily harvest. |
-| [hermes-agent](https://github.com/trymhaak/hermes-agent) | NousResearch's Hermes agent running 24/7 on a Mac Mini, driven over Telegram. |
+| [trym.cloud/security](https://trym.cloud/security/) | Public security profile, CV, defensive hunting notes, and [vulnerability disclosure policy](https://trym.cloud/security/disclosure/). |
+| [microsoftradar.com](https://microsoftradar.com/) | Independent status and incident-revision archive for Microsoft cloud services. |
+| [politipuls.no](https://politipuls.no/) | Live map and public MCP endpoint for Norwegian police incident data. |
+| [open-apis](https://github.com/trymhaak/open-apis) | Machine-readable catalog of free Norwegian public APIs for AI code agents. |
 | [mcp-for-udir](https://github.com/trymhaak/mcp-for-udir) | MCP server exposing Norwegian curriculum data (KL06/LK20) from Utdanningsdirektoratet. |
-| [custom-detection-validator](https://github.com/trymhaak/custom-detection-validator) | Pre-validates KQL for Defender XDR custom detections. Zero-install web version on GitHub Pages. |
 
-## How I work
+## Certifications
 
-- Agent-first: Claude Code and autonomous workflows run most of my stack, from research to deploys
-- Small tools over big platforms, shipped fast and iterated live
-- Everything observable and auditable, so the agents can be trusted with more
+- **Microsoft Certified: Security Operations Analyst Associate (SC-200)** — Active (valid through June 2027, Credential ID `AF8BA78497125298`)
+- **Microsoft Certified: Identity and Access Administrator Associate (SC-300)** — Active (valid through August 2027)
+- **Microsoft Certified: Azure Fundamentals (AZ-900)** — Credential ID `I810-5979`
+- **NSM ICT Security Principles** — Norwegian National Security Authority (`E320-Sikkerhetsmåneden2022`)
 
-## Links
+## Contact & security disclosure
 
-- Website: [trym.cloud](https://trym.cloud)
-- AI-curated security newsfeed: [trym.cloud/security/newsfeed](https://trym.cloud/security/newsfeed/)
+- Security profile & CV: [trym.cloud/security](https://trym.cloud/security/) · [trym.cloud/cv](https://trym.cloud/cv/)
+- Vulnerability disclosure: [trym.cloud/security/disclosure](https://trym.cloud/security/disclosure/) (`/.well-known/security.txt`)
+- LinkedIn: [linkedin.com/in/trym-haakansson](https://www.linkedin.com/in/trym-haakansson)
