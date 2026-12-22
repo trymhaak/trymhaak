@@ -16,7 +16,7 @@ Independently, I maintain open-source Microsoft security tooling and run public 
 
 | Project | What it is |
 |---|---|
-| [trym.cloud/security](https://trym.cloud/security/) | Public security profile, CV, defensive hunting notes, and [vulnerability disclosure policy](https://trym.cloud/security/disclosure/). |
+| [trym.vidt.no/security](https://trym.vidt.no/security/) | Public security profile, CV, defensive hunting notes, and [vulnerability disclosure policy](https://trym.vidt.no/security/disclosure/). |
 | [microsoftradar.com](https://microsoftradar.com/) | Independent status and incident-revision archive for Microsoft cloud services. |
 | [politipuls.no](https://politipuls.no/) | Live map and public MCP endpoint for Norwegian police incident data. |
 | [open-apis](https://github.com/trymhaak/open-apis) | Machine-readable catalog of free Norwegian public APIs for AI code agents. |
@@ -31,6 +31,6 @@ Independently, I maintain open-source Microsoft security tooling and run public 
 
 ## Contact & security disclosure
 
-- Security profile & CV: [trym.cloud/security](https://trym.cloud/security/) · [trym.cloud/cv](https://trym.cloud/cv/)
-- Vulnerability disclosure: [trym.cloud/security/disclosure](https://trym.cloud/security/disclosure/) (`/.well-known/security.txt`)
+- Security profile & CV: [trym.vidt.no/security](https://trym.vidt.no/security/) · [trym.vidt.no/cv](https://trym.vidt.no/cv/)
+- Vulnerability disclosure: [trym.vidt.no/security/disclosure](https://trym.vidt.no/security/disclosure/) (`/.well-known/security.txt`)
 - LinkedIn: [linkedin.com/in/trym-haakansson](https://www.linkedin.com/in/trym-haakansson)
